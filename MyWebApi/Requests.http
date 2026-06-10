@@ -1,0 +1,8 @@
+POST /WeatherForecast  HTTP/1.1
+Host: localhost:5001
+Content-Type: application/json
+{
+  "date": "2024-07-01T00:00:00Z",
+  "temperatureC": 25,
+  "summary": "Sunny"
+}
